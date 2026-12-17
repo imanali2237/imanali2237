@@ -47,6 +47,8 @@ Your backend makes **one API call**. NotifyHub sends the email, rings the notifi
 
 ### 📫 Find me
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Iman_Ali-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iman-ali-1517692ab/)
+
 [NotifyHub website](https://notifyhub-website.vercel.app) · [npm](https://www.npmjs.com/org/notifyhubjs) · [Docker Hub](https://hub.docker.com/u/iman04)
 
 Feedback, ideas and contributions to NotifyHub are always welcome: [open an issue](https://github.com/imanali2237/notifyhub/issues) or a pull request.
