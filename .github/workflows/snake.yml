@@ -28,9 +28,11 @@ jobs:
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
 
+      # dist/ is owned by root (the snake action runs in a container), so the
+      # SVGs are copied to a fresh folder before committing them.
       - name: Publish to the output branch
-        working-directory: dist
         run: |
+          mkdir out && cp dist/*.svg out/ && cd out
           git init -q -b output
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
